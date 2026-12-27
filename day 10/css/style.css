@@ -1,10 +1,4 @@
-/* Descendant selector */
-nav a {
-  color: white;
-  text-decoration: none;
-}
-
-/* Body selector */
+/* General website styling */
 body {
   background-color: #f4f7fb;
   font-family: Arial, sans-serif;
@@ -37,13 +31,13 @@ a {
   color: #b8860b;
 }
 
+/* Navigation background */
+nav {
+  background-color: #111111;
+}
+
 /* Descendant selector */
 nav a {
   color: white;
   text-decoration: none;
-}
-
-/* Navigation background */
-nav {
-  background-color: #111111;
 }
